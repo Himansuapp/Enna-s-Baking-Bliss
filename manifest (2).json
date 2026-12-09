@@ -1,0 +1,13 @@
+{
+  "background_color": "#57066b",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "ENNA'S BAKING BLISS",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "ENNA'S BAKING BLISS",
+  "start_url": "/",
+  "theme_color": "#d4af73",
+  "id": "com.ennasbakingbliss.app",
+  "description": "Fresh homemade cakes baked goods and customise cupcakes and muffins"
+}
